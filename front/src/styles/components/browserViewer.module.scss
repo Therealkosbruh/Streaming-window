@@ -1,0 +1,139 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 8px;
+
+  @media (min-width: 1024px) {
+    padding: 24px;
+  }
+}
+
+.viewer {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  @media (min-width: 768px) {
+    width: 95vw;
+    height: 90vh;
+  }
+
+  @media (min-width: 1024px) {
+    width: 90vw;
+    height: 90vh;
+    max-width: 1400px;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #2a2a2a;
+  border-bottom: 1px solid #3a3a3a;
+  flex-shrink: 0;
+
+  @media (min-width: 768px) {
+    padding: 12px 16px;
+  }
+}
+
+// Status colors
+.status {
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+
+  @media (min-width: 768px) {
+    font-size: 14px;
+  }
+}
+
+.statusReady {
+  color: #4caf50;
+}
+
+.statusConnecting {
+  color: #ff9800;
+}
+
+.statusStarting {
+  color: #2196f3;
+}
+
+.statusError {
+  color: #f44336;
+}
+
+.statusDisconnected {
+  color: #9e9e9e;
+}
+
+.statusStopped {
+  color: #78909c;
+}
+
+// Close button with icon + hover scale
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+
+  &:hover {
+    transform: scale(1.25);
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.browserFrame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  background: #000;
+  cursor: default;
+  outline: none;
+  overflow: hidden;
+
+  &:focus {
+    outline: 2px solid #4a9eff;
+  }
+}
+
+.video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  background: #000;
+}

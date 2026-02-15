@@ -1,0 +1,14 @@
+{
+  "spotify": {
+    "name": "Spotify",
+    "icon": "/icons/services/spotify.svg"
+  },
+  "youtube": {
+    "name": "YouTube",
+    "icon": "/icons/services/youtube.svg"
+  },
+  "soundCloud": {
+    "name": "SoundCloud",
+    "icon": "/icons/services/soundcloud.svg"
+  }
+}

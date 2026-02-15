@@ -1,0 +1,49 @@
+.serviceButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 24px;
+  border: 1px solid #c0c0c0;
+  border-radius: 20px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+  }
+
+  &:hover::before {
+    opacity: 1;
+  }
+
+  &.spotify::before {
+    background: linear-gradient(135deg, #1db954 0%, #1ed760 100%);
+  }
+
+  &.youtube::before {
+    background: linear-gradient(135deg, #ff0000 0%, #ff4444 100%);
+  }
+
+  &.soundCloud::before {
+    background: linear-gradient(135deg, #ff5500 0%, #ff7700 100%);
+  }
+
+  &:hover {
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+  }
+}
